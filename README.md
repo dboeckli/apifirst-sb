@@ -1,5 +1,8 @@
 # API First with Spring Boot
 
+[![Build](https://github.com/dboeckli/apifirst-sb/actions/workflows/build.yml/badge.svg)](https://github.com/dboeckli/apifirst-sb/actions/workflows/build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **API Docs:** <https://dboeckli.github.io/apifirst-sb/>
 
 OpenAPI 3.0.3 definition for the example Customer, Product, and Order API. This repo contains no
@@ -76,15 +79,13 @@ Run the `sbx` commands in PowerShell on the Windows host.
 Allow the kit source once:
 
 ```powershell
-sbx settings set kit.allowedSources --% "[\"docker.io/\",\"codeberg.org/dboeckli/\"]"
+sbx settings set kit.allowedSources --% "[\"docker.io/\",\"github.com/dboeckli/\",\"codeberg.org/dboeckli/\"]"
 ```
 
 Start a new OpenCode sandbox:
 
 ```powershell
-sbx run opencode `
-    --kit "git+https://codeberg.org/dboeckli/opencode-sandbox-kit.git#dir=opencode-agent" `
-    --template docker.io/domboeckli/sbx-opencode-tooling:latest `
+sbx run docker.io/domboeckli/sbx-opencode:latest `
     --skills=off `
     --static-mcp idea,k8s,docker `
     . `
@@ -96,3 +97,8 @@ sbx run opencode `
 - [Spec authoring / Redocly starter guide](docs/redocly-starter.md) — schemas, paths, `$ref`, code
   samples, and starter setup
 - [AGENTS.md](AGENTS.md) — instructions for AI/agent sessions
+
+## Credits
+
+Many thanks to **John Thompson** ([@springframeworkguru](https://github.com/springframeworkguru), [springframework.guru](https://springframework.guru))
+for his excellent Spring Framework / Spring Boot courses on Udemy.
