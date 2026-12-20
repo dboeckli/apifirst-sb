@@ -6,7 +6,7 @@ on:
   pull_request:
     branches: [ "main", "master", "development" ]
   schedule:
-    - cron: '5 2 * * *' # daily at 2:05
+    - cron: '5 16 1-31/2 * *' # every 2 days at 16:05 UTC (odd days)
 
 jobs:
   build-and-test:
